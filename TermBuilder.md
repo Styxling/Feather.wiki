@@ -7,22 +7,22 @@ TermBuilder is the creation tool for objectives used in various gamemodes. It ha
 TermBuilder.Block(...)
 ```
 
-- [CTFlag](https://github.com/Styxling/Feather/wiki/TermTypeCTF)
+[CTFlag](https://github.com/Styxling/Feather/wiki/TermTypeCTF)
 ```lua
 TermBuilder.CTFlag(...)
 ```
 
-- [Point](https://github.com/Styxling/Feather/wiki/TermTypeClassic)
+[Point](https://github.com/Styxling/Feather/wiki/TermTypeClassic)
 ```lua
 TermBuilder.Point(...)
 ```
 
-- [TurfWarsNode](https://github.com/Styxling/Feather/wiki/TermTypeNode)
+[TurfWarsNode](https://github.com/Styxling/Feather/wiki/TermTypeNode)
 ```lua
 TermBuilder.TurfWarsNode(...)
 ```
 
-- [TurfWarsTile](https://github.com/Styxling/Feather/wiki/TermTypeTile)
+[TurfWarsTile](https://github.com/Styxling/Feather/wiki/TermTypeTile)
 ```lua
 TermBuilder.TurfWarsTile(...)
 ```
