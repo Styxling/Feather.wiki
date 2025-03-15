@@ -1,6 +1,8 @@
 _The entire reason this wiki was made tbh_
 
-TermBuilder is the creation tool for objectives used in various gamemodes. It has no set functions and instead creates them depending on what elements are available. At time of writing, the current elements are:
+TermBuilder is the creation tool for objectives used in various gamemodes. It has no set functions and instead creates them depending on what elements are available. Arguments passed to the functions are the same as those of the constructors for the Element classes. 
+
+At time of writing, the current elements are:
 
 [Block](https://github.com/Styxling/Feather/wiki/TermTypeBlock)
 ```lua
