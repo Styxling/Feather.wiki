@@ -21,7 +21,7 @@ Directory(_folderName : string, ModuleName : string)
 ```
 
 # Children
-[Assets](https://github.com/Styxling/Feather/wiki/Assets)
+[Assets](https://github.com/Styxling/Feather/wiki/Assets)\n
 [Data](https://github.com/Styxling/Feather/wiki/Data)
 [Functions](https://github.com/Styxling/Feather/wiki/Functions)
 [Gamemode](https://github.com/Styxling/Feather/wiki/Gamemode)
