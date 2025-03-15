@@ -3,7 +3,7 @@ Allows for easy tracking of user pings to RemoteEvents and RemoteFunctions. If a
 Every time the 'check' method is run, a counter for the provided player is increased by 1. The counter decreases by 1 for every unit of time (see the .new function) that has passed since the last time they were checked.
 
 ```lua
-AntiRemoteSpam.new(limit : number: timeUnit : number)
+AntiRemoteSpam.new(limit : number, timeUnit : number)
 	-- Creases a new RemoteLimitClass
 	-- 'limit' is the upper limit that the counter can reach before the user is kicked.
 	-- 'limit' defaults to 24
