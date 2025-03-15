@@ -26,3 +26,6 @@ TermBuilder.TurfWarsNode(...)
 ```lua
 TermBuilder.TurfWarsTile(...)
 ```
+
+# Parent
+[Gamemode](https://github.com/Styxling/Feather/wiki/Gamemode)
