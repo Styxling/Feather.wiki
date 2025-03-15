@@ -28,5 +28,6 @@ Scorekeeper:updateAttributes()
 Scorekeeper:destroy()
 	-- Destroys the class, including the pointer
 
+```
 # Parent
 [Gamemode](https://github.com/Styxling/Feather/wiki/Gamemode)
