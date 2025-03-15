@@ -6,7 +6,7 @@ Stores modules that return either a single function or a table containing closel
   
 [ApplyAttributes](https://github.com/Styxling/Feather/wiki/ApplyAttributes)
   
-[ClearStats](https://github.com/Styxling/Feather/wiki/ClearStats)
+ClearStats [DEPRECIATED]
   
 [CopyTable](https://github.com/Styxling/Feather/wiki/CopyTable)
   
