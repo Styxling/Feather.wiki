@@ -1,6 +1,4 @@
-# Calc3 Module Documentation
-
-The **Calc3** module is a Lua script that converts time between numeric values (seconds) and human-friendly strings. It supports both basic and extended time formats.
+The **Calc3** module converts time between numeric values (seconds) and human-friendly strings. It supports both basic and extended time formats.
 
 ## What It Does
 
