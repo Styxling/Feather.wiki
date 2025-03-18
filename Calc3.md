@@ -57,6 +57,3 @@ print("Time in Seconds:", timeInSeconds)  -- e.g., 3661
 
 - **Error Handling:**  
   If an invalid string is provided to `stringToNumber`, the function returns `nil`.
-
-- **Customization:**  
-  You can adjust the logic for pluralization and time unit labels as needed.
