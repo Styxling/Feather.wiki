@@ -1,0 +1,1 @@
+The AtomicBinding module automatically connects parts of a hierarchy to a list of expected names. You provide a manifest with paths (like "UI/Header"), and when all these parts are found under a given root, it calls a function to set things up. It also cleans up and disconnects things if any part is removed or changed.
