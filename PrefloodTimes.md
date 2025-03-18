@@ -1,0 +1,1 @@
+This module stores and returns the current pre-flood times for different game modes. It serves as a simple stub to keep track of timing information along with an associated color.
