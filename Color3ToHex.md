@@ -18,8 +18,3 @@ local ColorToHex = Directory("_replicated", "Color3ToHex")
 local hexString = ColorToHex(Color3.new(1, 0, 0))
 print(hexString)  -- Output: "#FF0000"
 ```
-
-## How It Works
-
-- It multiplies each color component (R, G, B) by 255.
-- Uses `string.format` to convert the numbers into a two-digit hexadecimal format.
