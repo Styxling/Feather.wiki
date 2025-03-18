@@ -11,20 +11,6 @@ This module compiles a list of Roblox services into a single table, so you donâ€
 - **Environment Awareness:**  
   Some services are marked as `Client_Only` or `Studio_Only` to prevent them from being loaded in inappropriate environments.
 
-## How It Works
-
-1. **Configuration:**  
-   A table defines each service with its actual service name (`S`) and an array of alias names (`A`).  
-   
-2. **Compilation:**  
-   The module iterates over the services table and, for each service:
-   - It checks whether the service should be loaded based on the current environment.
-   - It calls `game:GetService()` to retrieve the service.
-   - It adds the service to a compiled table under both its full name and its aliases.
-   
-3. **Return:**  
-   The final table of services is returned, allowing you to reference any service by its full name or any of its aliases.
-
 ## Usage Example
 
 ```lua
