@@ -1,0 +1,1 @@
+This module applies visual modifications to sword meshes. It sets properties such as material, color, transparency, reflectance, decal settings, and mesh scaling using a set of default values (if no custom data is provided) and a lookup table of modification functions.
