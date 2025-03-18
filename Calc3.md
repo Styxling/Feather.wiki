@@ -34,8 +34,6 @@ The **Calc3** module converts time between numeric values (seconds) and human-fr
 
 ## Usage Example
 
-Calc3 is located in the **Replicated** subfolder. To load the module:
-
 ```lua
 local Directory = require(ServerStorage.Directory.MainModule)
 local Calc3 = Directory("_replicated", "Calc3")
@@ -49,11 +47,3 @@ print("Extended Time:", extendedStr) -- e.g., "0 week, 0 day, 1 hour, 1 minute, 
 local timeInSeconds = Calc3.con("1:01:01")
 print("Time in Seconds:", timeInSeconds)  -- e.g., 3661
 ```
-
-## Additional Notes
-
-- **Decimal Handling:**  
-  The module supports decimals and formats them based on the specified number of places.
-
-- **Error Handling:**  
-  If an invalid string is provided to `stringToNumber`, the function returns `nil`.
