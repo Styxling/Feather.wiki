@@ -13,7 +13,7 @@ Color3ToHex is located in the Replicated subfolder. To load the module:
 
 ```lua
 local Directory = require(ServerStorage.Directory.MainModule)
-local ColorToHex = Directory("_replicated", "ColorToHex")  -- Replace "ColorToHex" with the actual module name if different
+local ColorToHex = Directory("_replicated", "Color3ToHex")
 
 local hexString = ColorToHex(Color3.new(1, 0, 0))
 print(hexString)  -- Output: "#FF0000"
