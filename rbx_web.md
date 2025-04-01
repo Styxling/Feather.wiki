@@ -14,6 +14,7 @@ type page = {
 	body : {}, -- The main body of the page.
 	footer : {}, -- The page footer.
 }
+```
 The header, body, and footer can contain as many elements as you desire.
 
 ### Elements
