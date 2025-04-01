@@ -20,17 +20,17 @@ The header, body, and footer can contain as many elements as you desire.
 ### Elements
 Elements are dictionaries that contain data used by the rbx.web client to build pages. Elements are based on a limited version of HTML.
 
-Here are the existing elements:
-[br](https://github.com/Styxling/Feather/wiki/rbx_web_br)
-[div](https://github.com/Styxling/Feather/wiki/rbx_web_div)
-[drop](https://github.com/Styxling/Feather/wiki/rbx_web_drop)
-[hdiv](https://github.com/Styxling/Feather/wiki/rbx_web_hdiv)
-[img](https://github.com/Styxling/Feather/wiki/rbx_web_img)
-[invblock](https://github.com/Styxling/Feather/wiki/rbx_web_invblock)
-[line](https://github.com/Styxling/Feather/wiki/rbx_web_line)
-[nav](https://github.com/Styxling/Feather/wiki/rbx_web_nav)
-[p](https://github.com/Styxling/Feather/wiki/rbx_web_p)
-[vline](https://github.com/Styxling/Feather/wiki/rbx_web_vline)
+Here are the existing elements:  
+[br](https://github.com/Styxling/Feather/wiki/rbx_web_br)  
+[div](https://github.com/Styxling/Feather/wiki/rbx_web_div)  
+[drop](https://github.com/Styxling/Feather/wiki/rbx_web_drop)  
+[hdiv](https://github.com/Styxling/Feather/wiki/rbx_web_hdiv)  
+[img](https://github.com/Styxling/Feather/wiki/rbx_web_img)  
+[invblock](https://github.com/Styxling/Feather/wiki/rbx_web_invblock)  
+[line](https://github.com/Styxling/Feather/wiki/rbx_web_line)  
+[nav](https://github.com/Styxling/Feather/wiki/rbx_web_nav)  
+[p](https://github.com/Styxling/Feather/wiki/rbx_web_p)  
+[vline](https://github.com/Styxling/Feather/wiki/rbx_web_vline)  
 
 ## Style Sheets
 Style sheets can be used for entire websites or individual pages on a site. Like pages, they usually consist of a module with a unique name. Note that all style tags can be applied inside elements as well (see each element page to see what style tags they can use and how to apply them)
