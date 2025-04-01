@@ -4,6 +4,8 @@
 "Hello World!"
 ```
 
+Text can have rich text tags applied to it. Note that some style tags may override these.
+
 ## PROPERTIES
 ```lua
 type : "p"
