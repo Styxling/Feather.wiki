@@ -65,7 +65,7 @@ div = {margine = 5} -- This will make all div elements have a margine of 5 pixel
 
 ### 2. Tags
 The second category of style indexes are tags. These are custom style blocks that can be applied to individual elements whose "style" property is equal to a string. These style blocks must have indexes starting with an underscore. When referencing the tag in an element dictionary, the underscore is omitted:
-```
+```lua
 style = {
 	_example = {
 		text_color = Color3.new(.5, .5, 1)
@@ -75,6 +75,7 @@ style = {
 body = {
 	{type = "p", text = "Hello World!", style = "example"}
 }
+```
 
 ## Style Application Order
 Because there are so many layers to styles and how they are applied, here's a helpful list to help you visualize the order of priority. The higher on the list, the higher the priority.
