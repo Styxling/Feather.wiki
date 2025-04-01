@@ -6,8 +6,8 @@ Link values can be written in multiple ways:
 ```
 
 ## Elements
-The following elements use links:
-[p](https://github.com/Styxling/Feather/wiki/rbx_web_p)
+The following elements use links:  
+[p](https://github.com/Styxling/Feather/wiki/rbx_web_p)  
 [img](https://github.com/Styxling/Feather/wiki/rbx_web_img)
 
 ## Example
