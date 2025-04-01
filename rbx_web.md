@@ -20,6 +20,16 @@ The header, body, and footer can contain as many elements as you desire.
 ### Elements
 Elements are dictionaries that contain data used by the rbx.web client to build pages. Elements are based on a limited version of HTML.
 
+BEFORE GETTING INTO ELEMENTS:
+The pages for elements will include a data type called "scale" which is completely factitious in lua. For this project, the "scale" data type is a string which contains two pieces of information:  
+1. %
+2. Number between 0 - 1  
+	Using this will cause size values to use the Scale part of a UDim value rather than the Offset part.
+
+For example:
+line_height = "%0.9"
+	This will translate to UDim.new(0.9, 0)
+
 Here are the existing elements:  
 [br](https://github.com/Styxling/Feather/wiki/rbx_web_br)  
 [div](https://github.com/Styxling/Feather/wiki/rbx_web_div)  
