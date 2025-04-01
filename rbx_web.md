@@ -1,0 +1,80 @@
+rbx.web is a UI made to look like an old web browser from before the turn of the century, specifically taking inspiration from Windows 98 and Web 1.0. It features a unique markdown "language" that is used in ModuleScripts to create web pages for users to explore.
+
+To create a new website, create a folder in ReplicatedStorage > rbx.web > Sites and give it a unique name. This name will be used as the main part of the site's address. Inside that put two folders: "pages" and "style"
+
+The "pages" folder is made to hold ModuleScripts that each act as a page on that website. The "styles" folder is made to hold ModuleScripts that contain style dictionaries that can be used across multiple pages, allowing for easy visual cohesion across pages on a site.
+
+## Pages
+
+Page modules must each have their own names, and of them, at least one MUST be named "home" to serve as the website's home page. Page modules return a dictionary with the following structure:
+```lua
+type page = {
+	style : {} | string, -- Contains style data for the page. If the value is a string, a style module of that name will be imported in place of the table. Can be excluded.
+	header : {}, -- The page header.
+	body : {}, -- The main body of the page.
+	footer : {}, -- The page footer.
+}
+The header, body, and footer can contain as many elements as you desire.
+
+### Elements
+Elements are dictionaries that contain data used by the rbx.web client to build pages. Elements are based on a limited version of HTML.
+
+Here are the existing elements:
+[br](https://github.com/Styxling/Feather/wiki/rbx_web_br)
+[div](https://github.com/Styxling/Feather/wiki/rbx_web_div)
+[drop](https://github.com/Styxling/Feather/wiki/rbx_web_drop)
+[hdiv](https://github.com/Styxling/Feather/wiki/rbx_web_hdiv)
+[img](https://github.com/Styxling/Feather/wiki/rbx_web_img)
+[invblock](https://github.com/Styxling/Feather/wiki/rbx_web_invblock)
+[line](https://github.com/Styxling/Feather/wiki/rbx_web_line)
+[nav](https://github.com/Styxling/Feather/wiki/rbx_web_nav)
+[p](https://github.com/Styxling/Feather/wiki/rbx_web_p)
+[vline](https://github.com/Styxling/Feather/wiki/rbx_web_vline)
+
+## Style Sheets
+Style sheets can be used for entire websites or individual pages on a site. Like pages, they usually consist of a module with a unique name. Note that all style tags can be applied inside elements as well (see each element page to see what style tags they can use and how to apply them)
+
+If a style sheet named "default" exists, it will serve as a universal default for the entire website.
+
+In the case of style modules, they must return a dictionary where the indexes are broken into two categories:
+
+### 1. Elements / Page Parts
+Page parts include:  
+- page  
+- header  
+- body  
+- footer  
+
+"Page" is style data applied to all elements on the page. The other page parts are applied to the sections of the same name on the page.
+
+Elements can have styles applied to all instances of that element by using the element's name as an index:
+```lua
+div = {margine = 5} -- This will make all div elements have a margine of 5 pixels
+```
+
+### 2. Tags
+The second category of style indexes are tags. These are custom style blocks that can be applied to individual elements whose "style" property is equal to a string. These style blocks must have indexes starting with an underscore. When referencing the tag in an element dictionary, the underscore is omitted:
+```
+style = {
+	_example = {
+		text_color = Color3.new(.5, .5, 1)
+	}
+}
+
+body = {
+	{type = "p", text = "Hello World!", style = "example"}
+}
+
+## Style Application Order
+Because there are so many layers to styles and how they are applied, here's a helpful list to help you visualize the order of priority. The higher on the list, the higher the priority.
+
+1. Inline style / Custom style tag
+2. Element type in page's style guide
+3. Section type in page's style guide
+4. "page" index in page's style guide
+5. Element type in site's style guide
+6. Section type in site's style guide
+7. "page" index in site's style guide
+8. Element type's defaults
+9. Section type's defaults
+10. General defaults
