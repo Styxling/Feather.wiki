@@ -5,6 +5,11 @@ Link values can be written in multiple ways:
 "Website" -- Sends user to the default home page of the given website
 ```
 
+## Elements
+The following elements use links:
+[p](https://github.com/Styxling/Feather/wiki/rbx_web_p)
+[img](https://github.com/Styxling/Feather/wiki/rbx_web_img)
+
 ## Example
 ```lua
 {
