@@ -77,6 +77,22 @@ body = {
 }
 ```
 
+## Universal style tags
+Certain tags can be applied to almost all elements. Note that all other tags can be added to the style guide for all elements, however not all style tags have an application for all elements.
+
+Universal tags:
+```lua
+-- Defaults included as comments
+background_color : Color3 -- (1, 1, 1)
+outline = {
+	line_join_mode : Enum.LineJoinMode -- Miter
+	thickness : number -- 0 
+	color : Color3 -- (0, 0, 0)
+},
+styleDescends : boolean | number -- false
+```
+If styleDescends is true or a number, child elements will inherit the style of the parent. If styleDescends is specifically true, it it will apply to all descendants. This behavior can be cut off by having an element's style.styleDescends tag expressly set to false. If styleDescends is a number, the style will descend for that many generations. Once again, if an element's style.styleDescends tag is expressly set to false, the style will not descend to it or its children.
+
 ## Style Application Order
 Because there are so many layers to styles and how they are applied, here's a helpful list to help you visualize the order of priority. The higher on the list, the higher the priority.
 
