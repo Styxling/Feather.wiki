@@ -1,5 +1,15 @@
 [Home](https://github.com/Styxling/Feather/wiki)  
--------------------------
+-------------------------  
+[MainModule](https://github.com/Styxling/Feather/wiki/MainModule)  , 
+[Assets](https://github.com/Styxling/Feather/wiki/Assets), 
+[Data](https://github.com/Styxling/Feather/wiki/Data), 
+[Functions](https://github.com/Styxling/Feather/wiki/Functions), 
+[Gamemode](https://github.com/Styxling/Feather/wiki/Gamemode), 
+[MapMechanics](https://github.com/Styxling/Feather/wiki/MapMechanics), 
+[Mechanics](https://github.com/Styxling/Feather/wiki/Mechanics), 
+[Replicated](https://github.com/Styxling/Feather/wiki/Replicated), 
+[Services](https://github.com/Styxling/Feather/wiki/Services)  
+-------------------------  
 [rbx.web](https://github.com/Styxling/Feather/wiki/rbx_web)  
 Elements:  
 [br](https://github.com/Styxling/Feather/wiki/rbx_web_br), 
