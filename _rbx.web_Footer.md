@@ -1,5 +1,5 @@
-## [Home](https://github.com/Styxling/Feather/wiki)
-	### [rbx.web](https://github.com/Styxling/Feather/wiki/rbx_web)  
+[Home](https://github.com/Styxling/Feather/wiki)
+	[rbx.web](https://github.com/Styxling/Feather/wiki/rbx_web)  
 		Elements:  
 		[br](https://github.com/Styxling/Feather/wiki/rbx_web_br), 
 [div](https://github.com/Styxling/Feather/wiki/rbx_web_div), 
