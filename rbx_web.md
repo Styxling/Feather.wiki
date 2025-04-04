@@ -89,7 +89,7 @@ outline = {
 	thickness : number -- 0 
 	color : Color3 -- (0, 0, 0)
 },
-styleDescends : boolean | number -- false
+style_descends : boolean | number -- false
 ```
 If styleDescends is true or a number, child elements will inherit the style of the parent. If styleDescends is specifically true, it it will apply to all descendants. This behavior can be cut off by having an element's style.styleDescends tag expressly set to false. If styleDescends is a number, the style will descend for that many generations. Once again, if an element's style.styleDescends tag is expressly set to false, the style will not descend to it or its children.
 
